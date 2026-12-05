@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Geometry and Number Theory Workshop//Haikou 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:three-cities-gnt-20270111@workshop.local
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:Geometry & Number Theory Workshop
+LOCATION:Hainan University\, Haikou\, China
+DESCRIPTION:Geometry and number theory workshop. Programme subject to chan
+ ge.
+END:VEVENT
+END:VCALENDAR
