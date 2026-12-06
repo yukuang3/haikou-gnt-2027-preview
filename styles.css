@@ -82,6 +82,25 @@
   margin-bottom: 4px;
 }
 
+.registration-frame {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+#registration-form {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+}
+
+@media print {
+  .registration-frame {
+    display: none;
+  }
+}
+
 @media (max-width: 420px) {
   .visit-details > #registration {
     grid-template-columns: 1fr;
