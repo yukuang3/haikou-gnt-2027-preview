@@ -56,3 +56,35 @@
 .footer-ai-disclosure {
   flex-basis: 100%;
 }
+
+.visit-details .registration-deadlines {
+  margin: 0 0 16px;
+}
+
+.registration-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.registration-qr {
+  margin: 0;
+  text-align: center;
+  font-size: .875rem;
+}
+
+.registration-qr img {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 420px) {
+  .visit-details > #registration {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
