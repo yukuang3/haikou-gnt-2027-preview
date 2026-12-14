@@ -6,7 +6,7 @@ window.WORKSHOP = {
   location: { en: 'Hainan University, Haikou, China', zh: '中国海口 · 海南大学' },
   venueDetails: { en: 'The room and campus details will be announced here.', zh: '具体校区及会场信息将于此处公布。' },
   programmeUrl: '', // Optional relative PDF path or full URL.
-  speakersUpdated: { en: '5 December 2026', zh: '2026 年 12 月 5 日' },
+  speakersUpdated: { en: '14 December 2026', zh: '2026 年 12 月 14 日' },
   speakers: [
     { name: 'Weronika Czerniawska', zh: '', institution: 'Westlake University', institutionZh: '西湖大学' },
     { name: 'Paolo Dolce', zh: '', institution: 'Westlake University', institutionZh: '西湖大学' },
@@ -14,6 +14,7 @@ window.WORKSHOP = {
     { name: 'Lifan Guan', zh: '关力凡', institution: 'Westlake University', institutionZh: '西湖大学' },
     { name: 'Tao Gui', zh: '桂弢', institution: 'Westlake University', institutionZh: '西湖大学' },
     { name: 'Nuno Hultberg', zh: '', institution: 'Westlake University', institutionZh: '西湖大学' },
+    { name: 'Lingmin Liao', zh: '廖灵敏', institution: 'Wuhan University', institutionZh: '武汉大学' },
     { name: 'Long Liu', zh: '刘龙', institution: 'Westlake University', institutionZh: '西湖大学' },
     { name: 'Wenbin Luo', zh: '骆文斌', institution: 'East China Normal University', institutionZh: '华东师范大学' },
     { name: 'Rufei Ren', zh: '任汝飞', institution: 'Fudan University', institutionZh: '复旦大学' },
