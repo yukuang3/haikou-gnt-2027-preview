@@ -6,8 +6,9 @@ window.WORKSHOP = {
   location: { en: 'Hainan University, Haikou, China', zh: '中国海口 · 海南大学' },
   venueDetails: { en: 'The room and campus details will be announced here.', zh: '具体校区及会场信息将于此处公布。' },
   programmeUrl: '', // Optional relative PDF path or full URL.
-  speakersUpdated: { en: '14 December 2026', zh: '2026 年 12 月 14 日' },
+  speakersUpdated: { en: '15 December 2026', zh: '2026 年 12 月 15 日' },
   speakers: [
+    { name: 'Dandan Chen', zh: '陈旦旦', institution: 'Shanghai University', institutionZh: '上海大学' },
     { name: 'Weronika Czerniawska', zh: '', institution: 'Westlake University', institutionZh: '西湖大学' },
     { name: 'Paolo Dolce', zh: '', institution: 'Westlake University', institutionZh: '西湖大学' },
     { name: 'Yanbo Fang', zh: '方延博', institution: 'University of Gothenburg', institutionZh: '哥德堡大学' },
